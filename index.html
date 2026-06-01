@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Marketing Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); }
+        .card-shadow { transition: all 0.3s ease; }
+        .card-shadow:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+    </style>
+</head>
+<body class="bg-slate-50">
+    <nav class="fixed w-full z-50 glass border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold tracking-tighter bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">MK-AGENCY</div>
+            <a href="#contacto" class="bg-slate-900 text-white px-6 py-2 rounded-full text-sm font-bold hover:bg-indigo-600 transition">Contactar</a>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-16 px-6 text-center">
+        <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 tracking-tight">Social Media <br><span class="text-indigo-600">Results Driven.</span></h1>
+        <p class="text-xl text-slate-500 max-w-2xl mx-auto font-light">Estrategias que convierten seguidores en clientes. Mira nuestros últimos casos de éxito.</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Caso 1 -->
+            <div class="bg-white rounded-3xl overflow-hidden border border-slate-100 card-shadow">
+                <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800" class="w-full h-64 object-cover">
+                <div class="p-8">
+                    <p class="text-indigo-600 font-bold text-xs uppercase tracking-widest mb-2">E-commerce / Moda</p>
+                    <h3 class="text-2xl font-bold mb-4">Aumento de Ventas 45%</h3>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed text-italic italic">"Reestructuramos el contenido visual enfocándonos en Reels de producto y micro-influencers."</p>
+                    <div class="grid grid-cols-2 gap-4 border-t pt-4">
+                        <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">Followers</p><p class="text-lg font-bold">+12,000</p></div>
+                        <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">ROAS</p><p class="text-lg font-bold">5.2x</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Caso 2 -->
+            <div class="bg-white rounded-3xl overflow-hidden border border-slate-100 card-shadow">
+                <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800" class="w-full h-64 object-cover">
+                <div class="p-8">
+                    <p class="text-indigo-600 font-bold text-xs uppercase tracking-widest mb-2">Gastronomía</p>
+                    <h3 class="text-2xl font-bold mb-4">Reservas Full House</h3>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed italic">"Implementamos pauta local con videos de 'experiencia en mesa' logrando reservas agotadas."</p>
+                    <div class="grid grid-cols-2 gap-4 border-t pt-4">
+                        <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">Costo/Lead</p><p class="text-lg font-bold">.20 USD</p></div>
+                        <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">Engagement</p><p class="text-lg font-bold">+18%</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Caso 3 -->
+            <div class="bg-white rounded-3xl overflow-hidden border border-slate-100 card-shadow">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800" class="w-full h-64 object-cover">
+                <div class="p-8">
+                    <p class="text-indigo-600 font-bold text-xs uppercase tracking-widest mb-2">Clínica Dental</p>
+                    <h3 class="text-2xl font-bold mb-4">Captación de Pacientes</h3>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed italic">"Campaña de Google Ads + Instagram enfocada en implantes dentales de alta gama."</p>
+                    <div class="grid grid-cols-2 gap-4 border-t pt-4">
+                        <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">Leads/Mes</p><p class="text-lg font-bold">140</p></div>
+                        <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">Inversión</p><p class="text-lg font-bold">Rentable</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Caso 4 -->
+            <div class="bg-white rounded-3xl overflow-hidden border border-slate-100 card-shadow">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800" class="w-full h-64 object-cover">
+                <div class="p-8">
+                    <p class="text-indigo-600 font-bold text-xs uppercase tracking-widest mb-2">Real Estate</p>
+                    <h3 class="text-2xl font-bold mb-4">Venta de Departamentos</h3>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed italic">"Contenido cinematográfico de propiedades con segmentación de alto poder adquisitivo."</p>
+                    <div class="grid grid-cols-2 gap-4 border-t pt-4">
+                        <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">Citas</p><p class="text-lg font-bold">45</p></div>
+                        <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">Ventas</p><p class="text-lg font-bold">3</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Caso 5 -->
+            <div class="bg-white rounded-3xl overflow-hidden border border-slate-100 card-shadow lg:col-span-2">
+                <div class="flex flex-col md:flex-row">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800" class="md:w-1/2 h-full object-cover">
+                    <div class="p-8 md:w-1/2">
+                        <p class="text-indigo-600 font-bold text-xs uppercase tracking-widest mb-2">SaaS / Tech</p>
+                        <h3 class="text-3xl font-bold mb-4">Escalado Global</h3>
+                        <p class="text-slate-500 text-sm mb-6 leading-relaxed italic">"Estrategia de LinkedIn Ads y contenido educativo para fundadores de startups en Latam."</p>
+                        <div class="flex gap-10 border-t pt-6">
+                            <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">Descargas</p><p class="text-2xl font-bold">+5k</p></div>
+                            <div><p class="text-xs text-slate-400 uppercase font-bold text-[10px]">CAC</p><p class="text-2xl font-bold">-30%</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="contacto" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto bg-slate-900 rounded-[3rem] p-12 text-center text-white">
+            <h2 class="text-4xl font-bold mb-4">¿Hacemos crecer tu marca?</h2>
+            <p class="text-slate-400 mb-8 max-w-md mx-auto">Estoy listo para crear la estrategia que tu negocio necesita.</p>
+            <a href="mailto:hola@tuagencia.com" class="inline-block bg-white text-slate-900 px-10 py-4 rounded-full font-bold hover:bg-indigo-500 hover:text-white transition">
+                Hablemos hoy mismo
+            </a>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-400 text-[10px] uppercase tracking-[3px]">
+        © 2024 Tu Nombre / Agencia Digital
+    </footer>
+</body>
+</html>
